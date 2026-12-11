@@ -1,0 +1,7 @@
+{
+  "name": "attendance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "npx serve@14.2.3 ." }
+}

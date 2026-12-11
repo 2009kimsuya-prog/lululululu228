@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Посещаемость</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Посещаемость</h1>
+    <p id="message" role="status"></p>
+
+    <section>
+      <h2>Группа</h2>
+      <form id="add-form" novalidate>
+        <input id="name" placeholder="Имя и фамилия" aria-label="Имя и фамилия">
+        <button>Добавить</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Отметка на паре</h2>
+      <label>Дата <input type="date" id="date"></label>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>Студент</th><th>Отметка</th><th>Посещаемость</th><th></th></tr></thead>
+          <tbody id="students"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>История занятий</h2>
+      <div id="history"></div>
+      <button id="export">Скачать CSV</button>
+    </section>
+  </main>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
